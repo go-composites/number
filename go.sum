@@ -10,8 +10,8 @@ github.com/go-composites/array v0.0.0-20261108005945-6e532871dc66 h1:7EN7+azo7O0
 github.com/go-composites/array v0.0.0-20261108005945-6e532871dc66/go.mod h1:riUQ4v3IKmYugWIir2dA3XylDtHqQShtceV5+f7gF+U=
 github.com/go-composites/boolean v0.0.0-20261214094942-99f49bd84d63 h1:QB42n0OSpcbuTMSHZxcW9vILu56BuiCZhnUL7QdPZb4=
 github.com/go-composites/boolean v0.0.0-20261214094942-99f49bd84d63/go.mod h1:ENuDjGSVx5g381AWTdvnVsq0r1TEKEMHkLzyDMi/Ct8=
-github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc h1:xKqZBOnQeD+JnP3yKAnPeAEij1T0KkDw2QcoOcoeZYA=
-github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc/go.mod h1:+jMvFF5nZARYJ1mbyntyKLpBH7Gr5WNgUWHvO58OZhA=
+github.com/go-composites/error v0.0.0-20261218011107-4548a2e9a8b4 h1:6pbWNSLnUBzC2RLNxR2RcIrH1UDtoavJh7kYNHCexAM=
+github.com/go-composites/error v0.0.0-20261218011107-4548a2e9a8b4/go.mod h1:FCZMJtXZTR1AhupKCuJT730IDLJVNRvCtkB/kdxeeRI=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76 h1:4BbtLIZsz6k1Rbi5/9gQbJ0GkvtesOi8/ouz2YVpEhM=
 github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76/go.mod h1:LDeybE7/67ZQOTbvo/ciq0kGnmJ/0cJuXJKJLXcG01g=
 github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531 h1:BdHLoNh7YdaL+F3+8vO3nRoo7yTkLcawMdyaZGOz1tg=
